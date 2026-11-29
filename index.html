@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="pages/shared/train-schedule-public.html">Train Schedule</a></li><li><a href="pages/shared/about.html">About the Railway</a></li><li><a href="pages/shared/contact.html">Contact Us</a></li><li><a href="pages/shared/login.html">Login</a></li><li><a href="pages/shared/register.html">Passenger Registration</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Home</h2>
+    <section><h2>Welcome</h2><p>Search trains, book seats, pay and manage your journey in one place. City, city-to-city, international and freight services.</p><form id="quick-search" action="pages/passenger/booking/search-results.html" method="get"><fieldset><legend>Quick train search</legend><p class="form-group"><label for="from">From</label><br><select id="from" name="from" required><option value="">-- Select --</option><option value="Addis Ababa (Lebu)">Addis Ababa (Lebu)</option><option value="Adama">Adama</option><option value="Mieso">Mieso</option><option value="Dire Dawa">Dire Dawa</option><option value="Djibouti">Djibouti</option></select></p><p class="form-group"><label for="to">To</label><br><select id="to" name="to" required><option value="">-- Select --</option><option value="Addis Ababa (Lebu)">Addis Ababa (Lebu)</option><option value="Adama">Adama</option><option value="Mieso">Mieso</option><option value="Dire Dawa">Dire Dawa</option><option value="Djibouti">Djibouti</option></select></p><p class="form-group"><label for="date">Travel date</label><br><input type="date" id="date" name="date" placeholder="" required></p><p class="form-group"><label for="passengers">Passengers</label><br><input type="number" id="passengers" name="passengers" placeholder="" required></p></fieldset><p><button type="submit">Search Trains</button></p></form><br></section><section><h2>What the system offers</h2><ul><li>Train search and seat availability</li><li>Ticket booking and reservation</li><li>Payment recording</li><li>Cancellation and refund</li><li>Trip status and delay updates</li><li>Ticket verification and boarding</li><li>Schedule, route and price management</li><li>Reports and record keeping</li></ul></section><section><h2>Staff and passenger portals</h2><ul class="card-list"><li><p><a href="pages/passenger/account/passenger-dashboard.html">Passenger Dashboard</a></p></li><li><p><a href="pages/station-worker/worker-dashboard.html">Station Worker Dashboard</a></p></li><li><p><a href="pages/driver/driver-dashboard.html">Driver Dashboard</a></p></li><li><p><a href="pages/dispatcher/dispatcher-dashboard.html">Dispatcher Dashboard</a></p></li><li><p><a href="pages/manager/manager-dashboard.html">Manager Dashboard</a></p></li></ul></section>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
