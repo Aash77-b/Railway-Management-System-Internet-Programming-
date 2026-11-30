@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebook Passengers | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="dispatcher-dashboard.html">Dispatcher Dashboard</a></li><li><a href="schedule-list.html">Schedule List</a></li><li><a href="create-schedule.html">Create Schedule</a></li><li><a href="monitor-trips.html">Monitor Trips</a></li><li><a href="record-delay.html">Record Delay</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Rebook Passengers</h2>
+    <form id="rebook-form" action="#" method="post"><fieldset><legend>Move affected passengers</legend><p class="form-group"><label for="old">Cancelled trip</label><br><select id="old" name="old" required><option value="">-- Select --</option><option value="TR-502">TR-502</option></select></p><p class="form-group"><label for="new">New train</label><br><select id="new" name="new" required><option value="">-- Select --</option><option value="T103">T103</option><option value="T105">T105</option></select></p><p class="form-group"><input type="checkbox" id="notify" name="notify"> <label for="notify">Send notification</label></p></fieldset><p><button type="submit">Rebook all</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Affected passengers (sample)</caption><thead><tr><th>Ticket</th><th>Passenger</th><th>Old seat</th></tr></thead><tbody><tr><td>TKT-000130</td><td>Sample A</td><td>2C</td></tr><tr><td>TKT-000131</td><td>Sample B</td><td>2D</td></tr></tbody></table>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
