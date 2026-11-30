@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Record Delay | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="dispatcher-dashboard.html">Dispatcher Dashboard</a></li><li><a href="schedule-list.html">Schedule List</a></li><li><a href="create-schedule.html">Create Schedule</a></li><li><a href="monitor-trips.html">Monitor Trips</a></li><li><a href="record-delay.html">Record Delay</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Record Delay</h2>
+    <form id="delay-form" action="#" method="post"><fieldset><legend>Delay details</legend><p class="form-group"><label for="trip">Trip</label><br><select id="trip" name="trip" required><option value="">-- Select --</option><option value="TR-501">TR-501</option><option value="TR-502">TR-502</option><option value="TR-503">TR-503</option></select></p><p class="form-group"><label for="minutes">Delay (minutes)</label><br><input type="number" id="minutes" name="minutes" placeholder="" required></p><p class="form-group"><label for="reason">Reason</label><br><select id="reason" name="reason" required><option value="">-- Select --</option><option value="Repair">Repair</option><option value="Weather">Weather</option><option value="Technical fault">Technical fault</option><option value="Accident">Accident</option><option value="Other">Other</option></select></p><p class="form-group"><input type="checkbox" id="notify" name="notify"> <label for="notify">Notify passengers</label></p></fieldset><p><button type="submit">Save delay</button></p></form><br>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
