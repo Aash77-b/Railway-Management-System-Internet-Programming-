@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Schedule | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="dispatcher-dashboard.html">Dispatcher Dashboard</a></li><li><a href="schedule-list.html">Schedule List</a></li><li><a href="create-schedule.html">Create Schedule</a></li><li><a href="monitor-trips.html">Monitor Trips</a></li><li><a href="record-delay.html">Record Delay</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  
+
+  <main>
+    <h2 class="page-title">Create Schedule</h2>
+    <form id="schedule-form" action="#" method="post"><fieldset><legend>New schedule</legend><p class="form-group"><label for="train">Train</label><br><select id="train" name="train" required><option value="">-- Select --</option><option value="T101">T101</option><option value="T102">T102</option><option value="T201">T201</option></select></p><p class="form-group"><label for="route">Route</label><br><select id="route" name="route" required><option value="">-- Select --</option><option value="Addis Ababa - Dire Dawa">Addis Ababa - Dire Dawa</option><option value="Addis Ababa - Djibouti">Addis Ababa - Djibouti</option><option value="City service">City service</option></select></p><p class="form-group"><label for="date">Departure date</label><br><input type="date" id="date" name="date" placeholder="" required></p><p class="form-group"><label for="dep">Departure time</label><br><input type="time" id="dep" name="dep" placeholder="" required></p><p class="form-group"><label for="arr">Arrival time</label><br><input type="time" id="arr" name="arr" placeholder="" required></p></fieldset><p><button type="submit">Save schedule</button></p></form><br>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
