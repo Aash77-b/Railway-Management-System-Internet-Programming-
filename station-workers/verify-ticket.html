@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify Ticket | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="worker-dashboard.html">Station Worker Dashboard</a></li><li><a href="verify-ticket.html">Verify Ticket</a></li><li><a href="boarding-list.html">Boarding List</a></li><li><a href="assist-passenger.html">Assist Passenger</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Verify Ticket</h2>
+    <form id="verify-form" action="#" method="post"><fieldset><legend>Check a passenger ticket</legend><p class="form-group"><label for="ticket">Ticket number</label><br><input type="text" id="ticket" name="ticket" placeholder="" required></p><p class="form-group"><label for="doc">Travel document (international only)</label><br><input type="text" id="doc" name="doc" placeholder=""></p></fieldset><p><button type="submit">Verify</button></p></form><br><p>Result: <output>Valid / Invalid / Already used (shown after verification)</output></p>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>

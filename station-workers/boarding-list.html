@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boarding List | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="worker-dashboard.html">Station Worker Dashboard</a></li><li><a href="verify-ticket.html">Verify Ticket</a></li><li><a href="boarding-list.html">Boarding List</a></li><li><a href="assist-passenger.html">Assist Passenger</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Boarding List</h2>
+    <form id="boarding-form" action="#" method="get"><fieldset><legend>Select train</legend><p class="form-group"><label for="train">Train</label><br><select id="train" name="train" required><option value="">-- Select --</option><option value="T101">T101</option><option value="T103">T103</option><option value="T105">T105</option></select></p></fieldset><p><button type="submit">Load list</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Passengers (sample)</caption><thead><tr><th>Ticket</th><th>Passenger</th><th>Seat</th><th>Boarded</th></tr></thead><tbody><tr><td>TKT-000123</td><td>Sample Passenger A</td><td>3A</td><td><input type="checkbox" aria-label="Boarded TKT-000123"></td></tr><tr><td>TKT-000124</td><td>Sample Passenger B</td><td>3B</td><td><input type="checkbox" aria-label="Boarded TKT-000124"></td></tr></tbody></table><button type="button">Confirm boarding</button>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
