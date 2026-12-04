@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Trains | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="manager-dashboard.html">Manager Dashboard</a></li><li><a href="manage-users.html">Manage Users</a></li><li><a href="manage-routes.html">Manage Routes</a></li><li><a href="manage-ticket-prices.html">Manage Ticket Prices</a></li><li><a href="report-bookings.html">Bookings Report</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Manage Trains</h2>
+    <form id="train-form" action="#" method="post"><fieldset><legend>Add train</legend><p class="form-group"><label for="no">Train number</label><br><input type="text" id="no" name="no" placeholder="" required></p><p class="form-group"><label for="type">Type</label><br><select id="type" name="type" required><option value="">-- Select --</option><option value="Passenger">Passenger</option><option value="Freight">Freight</option></select></p><p class="form-group"><label for="carriages">Carriages</label><br><input type="number" id="carriages" name="carriages" placeholder="" required></p><p class="form-group"><label for="cap">Seat capacity</label><br><input type="number" id="cap" name="cap" placeholder="" required></p></fieldset><p><button type="submit">Add train</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Trains (sample)</caption><thead><tr><th>Train</th><th>Type</th><th>Carriages</th><th>Capacity</th><th>Actions</th></tr></thead><tbody><tr><td>T101</td><td>Passenger</td><td>6</td><td>360</td><td>Edit | Delete</td></tr><tr><td>F301</td><td>Freight</td><td>20</td><td>-</td><td>Edit | Delete</td></tr></tbody></table>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>

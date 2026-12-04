@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Stations | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="manager-dashboard.html">Manager Dashboard</a></li><li><a href="manage-users.html">Manage Users</a></li><li><a href="manage-routes.html">Manage Routes</a></li><li><a href="manage-ticket-prices.html">Manage Ticket Prices</a></li><li><a href="report-bookings.html">Bookings Report</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Manage Stations</h2>
+    <form id="station-form" action="#" method="post"><fieldset><legend>Add station</legend><p class="form-group"><label for="name">Station name</label><br><input type="text" id="name" name="name" placeholder="" required></p><p class="form-group"><label for="city">City</label><br><input type="text" id="city" name="city" placeholder="" required></p><p class="form-group"><label for="platforms">Platforms</label><br><input type="number" id="platforms" name="platforms" placeholder="" required></p></fieldset><p><button type="submit">Add station</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Stations (sample)</caption><thead><tr><th>Station</th><th>City</th><th>Platforms</th><th>Actions</th></tr></thead><tbody><tr><td>Lebu</td><td>Addis Ababa</td><td>4</td><td>Edit | Delete</td></tr><tr><td>Dire Dawa</td><td>Dire Dawa</td><td>3</td><td>Edit | Delete</td></tr></tbody></table>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>

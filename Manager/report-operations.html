@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operations Report | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="manager-dashboard.html">Manager Dashboard</a></li><li><a href="manage-users.html">Manage Users</a></li><li><a href="manage-routes.html">Manage Routes</a></li><li><a href="manage-ticket-prices.html">Manage Ticket Prices</a></li><li><a href="report-bookings.html">Bookings Report</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Operations Report</h2>
+    <form id="filter-form" action="#" method="get"><fieldset><legend>Report filter</legend><p class="form-group"><label for="from">From date</label><br><input type="date" id="from" name="from" placeholder="" required></p><p class="form-group"><label for="to">To date</label><br><input type="date" id="to" name="to" placeholder="" required></p><p class="form-group"><label for="route">Route</label><br><select id="route" name="route" required><option value="">-- Select --</option><option value="All">All</option><option value="R1">R1</option><option value="R2">R2</option></select></p></fieldset><p><button type="submit">Generate report</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Operations (sample)</caption><thead><tr><th>Date</th><th>Trips</th><th>On time</th><th>Delayed</th><th>Cancelled</th></tr></thead><tbody><tr><td>2026-11-20</td><td>12</td><td>10</td><td>2</td><td>0</td></tr><tr><td>2026-11-21</td><td>12</td><td>9</td><td>2</td><td>1</td></tr></tbody></table><p><button type="button">Print / Export</button></p>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>

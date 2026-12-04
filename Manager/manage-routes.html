@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Routes | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="manager-dashboard.html">Manager Dashboard</a></li><li><a href="manage-users.html">Manage Users</a></li><li><a href="manage-routes.html">Manage Routes</a></li><li><a href="manage-ticket-prices.html">Manage Ticket Prices</a></li><li><a href="report-bookings.html">Bookings Report</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Manage Routes</h2>
+    <form id="route-form" action="#" method="post"><fieldset><legend>Add route</legend><p class="form-group"><label for="name">Route name</label><br><input type="text" id="name" name="name" placeholder="" required></p><p class="form-group"><label for="start">Start station</label><br><select id="start" name="start" required><option value="">-- Select --</option><option value="Addis Ababa (Lebu)">Addis Ababa (Lebu)</option><option value="Adama">Adama</option><option value="Mieso">Mieso</option><option value="Dire Dawa">Dire Dawa</option><option value="Djibouti">Djibouti</option></select></p><p class="form-group"><label for="end">End station</label><br><select id="end" name="end" required><option value="">-- Select --</option><option value="Addis Ababa (Lebu)">Addis Ababa (Lebu)</option><option value="Adama">Adama</option><option value="Mieso">Mieso</option><option value="Dire Dawa">Dire Dawa</option><option value="Djibouti">Djibouti</option></select></p><p class="form-group"><label for="km">Distance (km)</label><br><input type="number" id="km" name="km" placeholder="" required></p></fieldset><p><button type="submit">Add route</button></p></form><br><table border="1" cellpadding="12" cellspacing="0" width="100%"><caption>Routes (sample)</caption><thead><tr><th>Route</th><th>From</th><th>To</th><th>Actions</th></tr></thead><tbody><tr><td>R1</td><td>Addis Ababa (Lebu)</td><td>Dire Dawa</td><td>Edit | Delete</td></tr><tr><td>R2</td><td>Addis Ababa (Lebu)</td><td>Djibouti</td><td>Edit | Delete</td></tr></tbody></table>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
