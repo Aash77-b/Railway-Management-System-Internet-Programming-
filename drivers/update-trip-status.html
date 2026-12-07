@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Trip Status | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="driver-dashboard.html">Driver Dashboard</a></li><li><a href="assigned-trips.html">Assigned Trips</a></li><li><a href="update-trip-status.html">Update Trip Status</a></li><li><a href="trip-history.html">Trip History</a></li><li><a href="../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Update Trip Status</h2>
+    <form id="status-form" action="#" method="post"><fieldset><legend>Report trip progress</legend><p class="form-group"><label for="trip">Trip</label><br><select id="trip" name="trip" required><option value="">-- Select --</option><option value="TR-501">TR-501</option><option value="TR-502">TR-502</option></select></p><p class="form-group"><label for="station">Station</label><br><select id="station" name="station" required><option value="">-- Select --</option><option value="Addis Ababa (Lebu)">Addis Ababa (Lebu)</option><option value="Adama">Adama</option><option value="Mieso">Mieso</option><option value="Dire Dawa">Dire Dawa</option><option value="Djibouti">Djibouti</option></select></p><p class="form-group"><label for="status">Status</label><br><select id="status" name="status" required><option value="">-- Select --</option><option value="Departed">Departed</option><option value="Arrived">Arrived</option><option value="Delayed">Delayed</option></select></p><p class="form-group"><label for="note">Note</label><br><textarea id="note" name="note" rows="4"></textarea></p></fieldset><p><button type="submit">Submit status</button></p></form><br>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
