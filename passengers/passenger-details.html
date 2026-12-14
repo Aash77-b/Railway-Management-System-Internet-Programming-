@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passenger Details | Railway Management System</title>
+</head>
+<body>
+  <header>
+    <h1>Railway Management System</h1>
+    <p>Ethiopian Railways Corporation</p>
+    <nav aria-label="Main navigation"><ul><li><a href="../account/passenger-dashboard.html">Passenger Dashboard</a></li><li><a href="search-trains.html">Search Trains</a></li><li><a href="../account/my-bookings.html">My Bookings</a></li><li><a href="../account/notifications.html">Notifications</a></li><li><a href="../account/profile.html">My Profile</a></li><li><a href="../../shared/login.html">Logout</a></li></ul></nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2 class="page-title">Passenger Details</h2>
+    <form id="details-form" action="booking-summary.html" method="post"><fieldset><legend>Passenger 1</legend><p class="form-group"><label for="fullname">Full name</label><br><input type="text" id="fullname" name="fullname" placeholder="" required></p><p class="form-group"><label for="age">Age</label><br><input type="number" id="age" name="age" placeholder="" required></p><p class="form-group"><label for="gender">Gender</label><br><select id="gender" name="gender" required><option value="">-- Select --</option><option value="Female">Female</option><option value="Male">Male</option></select></p><p class="form-group"><label for="idtype">ID type</label><br><select id="idtype" name="idtype" required><option value="">-- Select --</option><option value="Fayda National ID">Fayda National ID</option><option value="Passport">Passport</option></select></p><p class="form-group"><label for="idnumber">ID number</label><br><input type="text" id="idnumber" name="idnumber" placeholder="" required></p><p class="form-group"><label for="phone">Phone</label><br><input type="tel" id="phone" name="phone" placeholder="" required></p><p class="form-group"><label for="email">Email</label><br><input type="email" id="email" name="email" placeholder="" required></p></fieldset><p><button type="submit">Continue</button></p></form><br>
+  </main>
+  <hr>
+
+  <footer>
+    <p>&copy; Ethiopian Railways Corporation</p>
+  </footer>
+
+</body>
+</html>
